@@ -66,9 +66,9 @@ CS计算机课程自学资源、教程、路线;Front-End前端工程师-全栈�
 
 ### 不错的网站
 
-* [build-your-own-x](https://github.com/danistefanovic/build-your-own-x) ⭐ 565,996 | 🐛 647 | 🌐 Markdown | 📅 2026-11-19 做项目
+* [build-your-own-x](https://github.com/danistefanovic/build-your-own-x) ⭐ 566,210 | 🐛 647 | 🌐 Markdown | 📅 2026-11-19 做项目
 
-* [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,612 | 🐛 215 | 🌐 Python | 📅 2026-11-23 做项目
+* [project-based-learning](https://github.com/practical-tutorials/project-based-learning) ⭐ 290,649 | 🐛 215 | 🌐 Python | 📅 2026-11-23 做项目
 
 * [AlgoryL/Projects-from-Scratch: Read and do projects.](https://github.com/AlgoryL/Projects-from-Scratch) ⭐ 1,967 | 🐛 5 | 📅 2023-03-26
 
@@ -95,9 +95,9 @@ CS计算机课程自学资源、教程、路线;Front-End前端工程师-全栈�
 
 # 备用CS资源大全
 
-* [OSSU](https://github.com/ossu/computer-science) ⭐ 211,621 | 🐛 33 | 🌐 HTML | 📅 2026-11-09
-* [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,006 | 🐛 7 | 📅 2026-11-24
-* [Open Source CS](https://github.com/ForrestKnight/open-source-cs) ⭐ 23,798 | 🐛 41 | 📅 2025-06-11
+* [OSSU](https://github.com/ossu/computer-science) ⭐ 211,648 | 🐛 33 | 🌐 HTML | 📅 2026-11-09
+* [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) ⭐ 85,084 | 🐛 4 | 📅 2026-11-28
+* [Open Source CS](https://github.com/ForrestKnight/open-source-cs) ⭐ 23,799 | 🐛 41 | 📅 2025-06-11
 * [p1xt-guides](https://github.com/P1xt/p1xt-guides) ⭐ 7,169 | 🐛 0 | 📅 2026-01-03
 * [Rusty-CS](https://github.com/AbdesamedBendjeddou/Rusty-CS) ⭐ 977 | 🐛 0 | 📅 2024-01-08
 * [CS1000](https://cs1000.vercel.app/)
@@ -117,7 +117,7 @@ CS计算机课程自学资源、教程、路线;Front-End前端工程师-全栈�
 
 > **前端工程师-全栈工程师课程自学资源、教程、路线 - Front-End Curriculum**
 
-* 参考: [spellbook-of-modern-webdev](https://github.com/dexteryy/spellbook-of-modern-webdev) ⭐ 17,970 | 🐛 24 | 📅 2023-12-18
+* 参考: [spellbook-of-modern-webdev](https://github.com/dexteryy/spellbook-of-modern-webdev) ⭐ 17,971 | 🐛 24 | 📅 2023-12-18
 * 参考：[MDN](https://developer.mozilla.org/zh-CN/docs/learn)
 * 参考：[The Odin Project](https://www.theodinproject.com/)
 * 参考：[learning-roadmap](https://frontendmasters.com/guides/learning-roadmap/)
@@ -214,7 +214,7 @@ CS计算机课程自学资源、教程、路线;Front-End前端工程师-全栈�
 
 > **人生之本，工作之本，夫妻生活之本。没有健康的身体，一切无从谈起。** `腰背腿优先级最高` `一周3 ~ 5练` `30 ~ 60分钟/练`
 
-* [程序员延寿指南 | A programmer's guide to live longer](https://github.com/geekan/HowToLiveLonger) ⭐ 36,324 | 🐛 45 | 🌐 HTML | 📅 2026-10-22
+* [程序员延寿指南 | A programmer's guide to live longer](https://github.com/geekan/HowToLiveLonger) ⭐ 36,325 | 🐛 45 | 🌐 HTML | 📅 2026-10-22
   <br>
 * [x] [番茄时钟和久坐提醒](https://getquicker.net/Sharedaction?code=b3b72194-9a89-4696-92bd-08d704390d81)
 * [x] 站立式工作台 :+1:
